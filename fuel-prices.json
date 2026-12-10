@@ -1,105 +1,105 @@
 {
-  "date": "20261209",
-  "updated": "2026-12-09",
+  "date": "20261210",
+  "updated": "2026-12-10",
   "source": "한국석유공사 오피넷",
   "oil": {
     "premium": {
-      "price": 2298.84,
-      "diff": -2.09
+      "price": 2296.16,
+      "diff": -2.68
     },
     "gasoline": {
-      "price": 1851.98,
-      "diff": -0.19
+      "price": 1851.77,
+      "diff": -0.21
     },
     "diesel": {
-      "price": 1839.99,
-      "diff": -0.16
+      "price": 1839.67,
+      "diff": -0.33
     },
     "lpg": {
-      "price": 1178.04,
-      "diff": 0.08
+      "price": 1178.18,
+      "diff": 0.14
     }
   },
   "sido": [
     {
       "name": "서울",
-      "price": 1879.89,
-      "diff": -0.35
+      "price": 1879.98,
+      "diff": 0.09
     },
     {
       "name": "경기",
-      "price": 1834.15,
-      "diff": -0.35
+      "price": 1833.72,
+      "diff": -0.49
     },
     {
       "name": "강원",
-      "price": 1856.35,
-      "diff": -0.21
+      "price": 1855.96,
+      "diff": -0.39
     },
     {
       "name": "충북",
-      "price": 1847.49,
-      "diff": -0.01
+      "price": 1847.36,
+      "diff": -0.13
     },
     {
       "name": "충남",
-      "price": 1846.05,
-      "diff": -0.28
+      "price": 1846.13,
+      "diff": 0.08
     },
     {
       "name": "전북",
-      "price": 1842.85,
-      "diff": -0.33
+      "price": 1842.7,
+      "diff": -0.15
     },
     {
       "name": "경북",
-      "price": 1833.61,
-      "diff": 0.03
+      "price": 1833.2,
+      "diff": -0.41
     },
     {
       "name": "경남",
-      "price": 1834.3,
-      "diff": -0.12
+      "price": 1833.81,
+      "diff": -0.49
     },
     {
       "name": "부산",
-      "price": 1822.15,
-      "diff": 0.28
+      "price": 1821.55,
+      "diff": -0.6
     },
     {
       "name": "제주",
-      "price": 1870.01,
-      "diff": 0.18
+      "price": 1870,
+      "diff": -0.01
     },
     {
       "name": "대구",
-      "price": 1811.32,
-      "diff": -0.34
+      "price": 1810.6,
+      "diff": -0.72
     },
     {
       "name": "인천",
-      "price": 1829.33,
-      "diff": 0.3
+      "price": 1828.41,
+      "diff": -0.92
     },
     {
       "name": "대전",
-      "price": 1823.87,
-      "diff": 0.01
+      "price": 1824.4,
+      "diff": 0.53
     },
     {
       "name": "울산",
-      "price": 1822.13,
-      "diff": -1.31
+      "price": 1822.02,
+      "diff": -0.11
     },
     {
       "name": "세종",
-      "price": 1839.02,
-      "diff": 0.79
+      "price": 1838.86,
+      "diff": -0.16
     },
     {
       "name": "전남광주",
-      "price": 1846.69,
-      "diff": 0.1
+      "price": 1846.24,
+      "diff": -0.45
     }
   ]
 }
